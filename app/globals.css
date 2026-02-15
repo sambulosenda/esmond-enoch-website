@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 60% 98%;
+    --foreground: 0 0% 10%;
+    --card: 40 60% 98%;
+    --card-foreground: 0 0% 10%;
+    --popover: 40 60% 98%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 348 57% 27%;
+    --primary-foreground: 37 45% 94%;
+    --secondary: 37 25% 92%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 37 25% 92%;
+    --muted-foreground: 30 8% 50%;
+    --accent: 44 55% 54%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 40 60% 98%;
+    --border: 33 18% 86%;
+    --input: 33 18% 86%;
+    --ring: 348 57% 27%;
+    --radius: 0.5rem;
+    --chart-1: 348 57% 27%;
+    --chart-2: 44 55% 54%;
+    --chart-3: 30 8% 50%;
+    --chart-4: 37 25% 92%;
+    --chart-5: 0 0% 10%;
+    --sidebar-background: 37 25% 96%;
+    --sidebar-foreground: 30 10% 15%;
+    --sidebar-primary: 348 57% 27%;
+    --sidebar-primary-foreground: 40 60% 98%;
+    --sidebar-accent: 37 25% 92%;
+    --sidebar-accent-foreground: 30 10% 15%;
+    --sidebar-border: 33 18% 88%;
+    --sidebar-ring: 348 57% 27%;
+  }
+
+  .dark {
+    --background: 20 10% 6%;
+    --foreground: 40 33% 95%;
+    --card: 20 10% 6%;
+    --card-foreground: 40 33% 95%;
+    --popover: 20 10% 6%;
+    --popover-foreground: 40 33% 95%;
+    --primary: 40 33% 95%;
+    --primary-foreground: 20 10% 6%;
+    --secondary: 20 8% 14%;
+    --secondary-foreground: 40 33% 95%;
+    --muted: 20 8% 14%;
+    --muted-foreground: 30 8% 60%;
+    --accent: 20 8% 14%;
+    --accent-foreground: 40 33% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 40 33% 95%;
+    --border: 20 8% 14%;
+    --input: 20 8% 14%;
+    --ring: 40 33% 80%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 20 10% 7%;
+    --sidebar-foreground: 40 33% 95%;
+    --sidebar-primary: 44 55% 54%;
+    --sidebar-primary-foreground: 20 10% 6%;
+    --sidebar-accent: 20 8% 12%;
+    --sidebar-accent-foreground: 40 33% 95%;
+    --sidebar-border: 20 8% 14%;
+    --sidebar-ring: 44 55% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-ivory text-charcoal antialiased;
+    font-family: var(--font-outfit), sans-serif;
+    overscroll-behavior: none;
+  }
+}
+
+/* Typography classes */
+.font-display {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-heading {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-body {
+  font-family: var(--font-outfit), sans-serif;
+}
+
+/* Smooth scroll, prevent overscroll bounce */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+}
+
+/* Gold accent line */
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C9A84C, transparent);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F0E8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4BAA9;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8A8178;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(107, 29, 42, 0.2);
+  color: #1A1A1A;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
